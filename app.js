@@ -34,11 +34,6 @@ async function main() {
     // use `await mongoose.connect('mongodb://user:password@127.0.0.1:27017/test');` if your database has auth enabled
   }
 
-
- 
-
-
-
   app.get("/listings/new",(req,res)=>{
     res.render("listings/new.ejs");
   })
